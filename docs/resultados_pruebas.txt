@@ -1,0 +1,19 @@
+test_alerts_export (test_app.POS.test_alerts_export) ... ok
+test_auth (test_app.POS.test_auth) ... ok
+test_credit_payment (test_app.POS.test_credit_payment) ... ok
+test_crud_search (test_app.POS.test_crud_search) ... ok
+test_csrf (test_app.POS.test_csrf) ... ok
+test_old_database (test_app.POS.test_old_database) ... ok
+test_pages (test_app.POS.test_pages) ... ok
+test_persistence (test_app.POS.test_persistence) ... ok
+test_sale_multiple (test_app.POS.test_sale_multiple) ... ok
+test_sku_category (test_app.POS.test_sku_category) ... ok
+test_stock_rejection (test_app.POS.test_stock_rejection) ... ok
+test_supplier (test_app.POS.test_supplier) ... ok
+test_validation (test_app.POS.test_validation) ... ok
+test_demo_integrity_and_repeat (test_demo.DemoTests.test_demo_integrity_and_repeat) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 2.927s
+
+OK
